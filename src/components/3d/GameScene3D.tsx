@@ -73,7 +73,7 @@ export const GameScene3D: React.FC<GameScene3DProps> = ({
   return (
     <div className="w-full h-full">
       <Canvas
-        shadows
+        shadows="percentage"
         gl={{
           antialias: true,
           toneMapping: THREE.ACESFilmicToneMapping,

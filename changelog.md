@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## 1.0.1 - 2026-11-26
+
+- Three.js épinglé à 0.182.0, dernière version sans l'avertissement `THREE.Clock` utilisé en interne par `@react-three/fiber` 9.6.1.
+- Ombres passées en `PCFShadowMap` (`shadows="percentage"`), ce qui supprime l'avertissement de dépréciation de `PCFSoftShadowMap`.
+
 ## 1.0.0 - 2026-11-26
 
 - Import de la variante `advanced-chess-game-development (1).zip`.
