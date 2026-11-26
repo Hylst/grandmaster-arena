@@ -1,5 +1,12 @@
 # Journal des modifications
 
+## 1.0.2 - 2026-11-26
+
+- Orientation 3D : les Blancs sont maintenant en bas par défaut, comme sur le plateau 2D et la carte « Joueur Blancs ». Le plateau pivote de 180 degrés pour les Noirs.
+- Couleurs des cases : parité corrigée, a1 est de nouveau foncée.
+- Rotation automatique désactivée pendant la partie : le plateau ne bouge plus après six secondes, ce qui évitait les clics sur une case voisine.
+- Vérification : un fou bloqué par un pion ne peut toujours pas capturer au-delà ; la légalité reste assurée par chess.js.
+
 ## 1.0.1 - 2026-11-26
 
 - Three.js épinglé à 0.182.0, dernière version sans l'avertissement `THREE.Clock` utilisé en interne par `@react-three/fiber` 9.6.1.

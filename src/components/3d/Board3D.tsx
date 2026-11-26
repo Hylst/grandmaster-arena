@@ -25,10 +25,12 @@ const THEMES: Record<BoardTheme, { light: string; dark: string; accent: string; 
   royal:     { light: '#C7D2FE', dark: '#312E81', accent: '#C084FC', frame: '#1E1B4B' },
 };
 
-const squareToWorld = (file: number, rank: number): [number, number, number] => [
-  file - 3.5,
+// Blancs en bas par defaut : l'axe des rangs est inverse par rapport a
+// l'ancien rendu, et le plateau pivote de 180 degres pour les Noirs.
+const squareToWorld = (file: number, rank: number, flipped: boolean): [number, number, number] => [
+  flipped ? 3.5 - file : file - 3.5,
   0,
-  rank - 3.5,
+  flipped ? rank - 3.5 : 3.5 - rank,
 ];
 
 interface SelectionState {
@@ -105,10 +107,8 @@ export const Board3D: React.FC<Board3DProps> = ({
         Array.from({ length: 8 }, (_, rIdx) => {
           const rank = rIdx + 1;
           const square = `${file}${rank}` as Square;
-          const adjustedFile = isFlipped ? 7 - fIdx : fIdx;
-          const adjustedRank = isFlipped ? 7 - rIdx : rIdx;
-          const isLight = (adjustedFile + adjustedRank) % 2 === 0;
-          const [x, _y, z] = squareToWorld(fIdx, rIdx);
+          const isLight = (fIdx + rIdx) % 2 === 1;
+          const [x, _y, z] = squareToWorld(fIdx, rIdx, isFlipped);
 
           const isLast = isLastMove(square);
           const isSel = isSelected(square);
@@ -143,7 +143,7 @@ export const Board3D: React.FC<Board3DProps> = ({
           const square = `${file}${rank}` as Square;
           const piece = game.get(square);
           if (!piece) return null;
-          const [x, _y, z] = squareToWorld(fIdx, rIdx);
+          const [x, _y, z] = squareToWorld(fIdx, rIdx, isFlipped);
           return (
             <Piece3D
               key={square}

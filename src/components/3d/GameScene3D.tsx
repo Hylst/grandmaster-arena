@@ -1,4 +1,4 @@
-import React, { Suspense, useEffect, useState } from 'react';
+import React, { Suspense } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import {
   OrbitControls,
@@ -39,13 +39,11 @@ const THEME_LIGHT_COLOR: Record<BoardTheme, string> = {
   royal: '#C084FC',
 };
 
-function CameraRig({ isFlipped }: { isFlipped: boolean }) {
+function CameraRig() {
   const { camera } = useThree();
 
   useFrame(() => {
-    const desiredY = 9.5;
-    const desiredZ = isFlipped ? -10 : 10;
-    camera.position.lerp(new THREE.Vector3(0, desiredY, desiredZ), 0.04);
+    camera.position.lerp(new THREE.Vector3(0, 9.5, 10), 0.04);
     camera.lookAt(0, 0, 0);
   });
 
@@ -61,14 +59,8 @@ export const GameScene3D: React.FC<GameScene3DProps> = ({
   lastMove,
   disabled = false,
 }) => {
-  const [autoRotate, setAutoRotate] = useState(false);
   const bgColor = THEME_BACKGROUND[boardTheme];
   const lightColor = THEME_LIGHT_COLOR[boardTheme];
-
-  useEffect(() => {
-    const t = setTimeout(() => setAutoRotate(true), 6000);
-    return () => clearTimeout(t);
-  }, []);
 
   return (
     <div className="w-full h-full">
@@ -175,17 +167,14 @@ export const GameScene3D: React.FC<GameScene3DProps> = ({
           enablePan={false}
           enableZoom={true}
           enableRotate={true}
-          autoRotate={autoRotate}
-          autoRotateSpeed={0.25}
           minDistance={5.5}
           maxDistance={18}
           minPolarAngle={Math.PI / 10}
           maxPolarAngle={Math.PI / 2.1}
           target={[0, 0, 0]}
-          onStart={() => setAutoRotate(false)}
         />
 
-        <CameraRig isFlipped={isFlipped} />
+        <CameraRig />
       </Canvas>
     </div>
   );
