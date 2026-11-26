@@ -1,5 +1,12 @@
 # Journal des modifications
 
+## 1.0.4 - 2026-11-27
+
+- Accueil : le sous-titre ne parle plus d'« expérience premium » ni d'« IA avancée ». Il annonce quatre niveaux d'IA, six thèmes et la vue 2D de secours, avec une pointe d'humour.
+- Sans WebGL : le bouton de bascule 3D/2D est masqué au lieu d'apparaître désactivé ; la mention « Mode 2D : WebGL indisponible » reste visible.
+- README : la ligne du repli 2D précise que le bouton de bascule n'apparaît qu'en mode 3D.
+- Citations : la formule attribuée à Blaise Pascal, apocryphe, est remplacée par une citation de club humoristique ; la citation de Capablanca est remplacée par une citation vérifiée ; Tarrasch et Tartakower sont marquées « attribuée à ».
+
 ## 1.0.3 - 2026-11-26
 
 - Cadrage 3D : caméra reculée à (0, 10.5, 11) pour afficher toute la rangée blanche avec une marge, sans couper le bas du plateau.

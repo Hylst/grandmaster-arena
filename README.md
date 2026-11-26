@@ -17,7 +17,7 @@ Joue ici : [games.hylst.fr/grandmaster-arena/](https://games.hylst.fr/grandmaste
 - Horloges bullet, blitz, rapide ou sans limite.
 - Historique des coups, révision, indice, annulation, rotation et abandon.
 - Export PGN et résumé de partie.
-- Vue 3D avec repli 2D automatique sans WebGL, bouton de bascule.
+- Vue 3D avec repli 2D automatique sans WebGL ; le bouton de bascule n'apparaît qu'en mode 3D.
 - Sons et musiques synthétisés dans le navigateur.
 - Aucune donnée conservée, aucun compte.
 

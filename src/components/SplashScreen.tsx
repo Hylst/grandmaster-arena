@@ -14,12 +14,12 @@ interface SplashScreenProps {
 }
 
 const CITATIONS = [
-  "« L'échec est une guerre sans armes, une guerre sans sang répandu. » (José Raúl Capablanca)",
-  "« Les échecs sont le gymnase de l'esprit. » (Blaise Pascal)",
+  "« On peut tirer plus d'utilité d'une partie perdue que de cent parties gagnées. » (José Raúl Capablanca)",
+  "« Les échecs sont le gymnase de l'esprit. La douche est froide, mais on y retourne. » (un joueur de club)",
   "« Les pions sont l'âme des échecs. » (François-André Danican Philidor)",
   "« Les échecs sont assez beaux pour y gaspiller sa vie. » (Hans Ree)",
-  "« Tout ce qui se trouve sur l'échiquier est exposé à être capturé. » (Siegbert Tarrasch)",
-  "« La tactique, c'est ce que tu fais quand il y a quelque chose à faire. La stratégie, c'est ce que tu fais quand il n'y a rien à faire. » (Savielly Tartakower)",
+  "« Tout ce qui se trouve sur l'échiquier est exposé à être capturé. » (attribuée à Siegbert Tarrasch)",
+  "« La tactique, c'est ce que tu fais quand il y a quelque chose à faire. La stratégie, c'est ce que tu fais quand il n'y a rien à faire. » (attribuée à Savielly Tartakower)",
 ];
 
 export const SplashScreen: React.FC<SplashScreenProps> = ({
@@ -138,7 +138,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({
           transition={{ delay: 1.0, duration: 0.8 }}
           className="text-sm md:text-base text-slate-300 max-w-lg tracking-wide"
         >
-          Une expérience d'échecs 3D premium propulsée par une IA avancée
+          Un jeu d'échecs 3D, quatre niveaux d'IA et six thèmes. Une vue 2D prend le relais si la carte graphique boude.
         </motion.p>
 
         {/* Citation */}

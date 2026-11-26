@@ -556,15 +556,16 @@ const App: React.FC = () => {
                   Mode 2D : WebGL indisponible
                 </span>
               )}
-              <button
-                type="button"
-                onClick={() => setView3D((value) => !value)}
-                disabled={!webglAvailable}
-                className="rounded-full bg-slate-950/85 px-2.5 py-1 text-[10px] font-bold text-slate-200 ring-1 ring-white/15 transition hover:bg-slate-800 disabled:cursor-not-allowed disabled:opacity-50"
-                title={webglAvailable ? 'Basculer entre la vue 3D et la vue 2D' : 'WebGL indisponible, vue 2D active'}
-              >
-                {view3D ? 'Vue 2D' : 'Vue 3D'}
-              </button>
+              {webglAvailable && (
+                <button
+                  type="button"
+                  onClick={() => setView3D((value) => !value)}
+                  className="rounded-full bg-slate-950/85 px-2.5 py-1 text-[10px] font-bold text-slate-200 ring-1 ring-white/15 transition hover:bg-slate-800"
+                  title="Basculer entre la vue 3D et la vue 2D"
+                >
+                  {view3D ? 'Vue 2D' : 'Vue 3D'}
+                </button>
+              )}
             </div>
           </div>
 
