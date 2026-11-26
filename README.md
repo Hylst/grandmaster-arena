@@ -13,6 +13,7 @@ Joue ici : [games.hylst.fr/grandmaster-arena/](https://games.hylst.fr/grandmaste
 - IA à quatre niveaux : facile, moyen, difficile et grand maître.
 - Mode deux joueurs, puzzles tactiques et éditeur de position FEN.
 - Six thèmes de plateau et quatre styles de pièces.
+- Plateau 3D avec les Blancs en bas par défaut ; le bouton Retourner pivote le plateau pour les Noirs.
 - Horloges bullet, blitz, rapide ou sans limite.
 - Historique des coups, révision, indice, annulation, rotation et abandon.
 - Export PGN et résumé de partie.

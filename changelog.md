@@ -1,5 +1,11 @@
 # Journal des modifications
 
+## 1.0.3 - 2026-11-26
+
+- Cadrage 3D : caméra reculée à (0, 10.5, 11) pour afficher toute la rangée blanche avec une marge, sans couper le bas du plateau.
+- Vérification : clic 3D e2-e4, annulation, indice, onglets Tactiques, Setup et Pass & Play, partie deux joueurs en bullet, horloges et menu des thèmes.
+- Image Open Graph, capture de documentation et vignette rafraîchies, Blancs en bas.
+
 ## 1.0.2 - 2026-11-26
 
 - Orientation 3D : les Blancs sont maintenant en bas par défaut, comme sur le plateau 2D et la carte « Joueur Blancs ». Le plateau pivote de 180 degrés pour les Noirs.

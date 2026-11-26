@@ -43,7 +43,7 @@ function CameraRig() {
   const { camera } = useThree();
 
   useFrame(() => {
-    camera.position.lerp(new THREE.Vector3(0, 9.5, 10), 0.04);
+    camera.position.lerp(new THREE.Vector3(0, 10.5, 11), 0.04);
     camera.lookAt(0, 0, 0);
   });
 
@@ -72,7 +72,7 @@ export const GameScene3D: React.FC<GameScene3DProps> = ({
           toneMappingExposure: 1.1,
           outputColorSpace: THREE.SRGBColorSpace,
         }}
-        camera={{ position: [0, 9.5, 10], fov: 36 }}
+        camera={{ position: [0, 10.5, 11], fov: 36 }}
         dpr={[1, 2]}
       >
         <color attach="background" args={[bgColor]} />
