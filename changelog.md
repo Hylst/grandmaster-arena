@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## [Sécurité] - 2026-11-27
+
+- Vite 7.3.8 et fflate 0.6.11 ; audit complet à 0 vulnérabilité.
+- Build de contrôle identique au `index.html` publié (1 477 896 octets) : aucune reconstruction utile, source seule mise à jour.
+
 ## 1.0.4 - 2026-11-27
 
 - Accueil : le sous-titre ne parle plus d'« expérience premium » ni d'« IA avancée ». Il annonce quatre niveaux d'IA, six thèmes et la vue 2D de secours, avec une pointe d'humour.
