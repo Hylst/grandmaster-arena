@@ -98,12 +98,17 @@ export const Header: React.FC<HeaderProps> = ({
           {/* Mobile Right Controls */}
           <div className="flex items-center gap-1.5 md:hidden">
             <button
+              type="button"
+              aria-label={soundEnabled ? "Couper le son" : "Activer le son"}
+              aria-pressed={soundEnabled}
               onClick={toggleSound}
               className="p-2 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 transition"
             >
               {soundEnabled ? <Volume2 className="w-5 h-5 text-indigo-400" /> : <VolumeX className="w-5 h-5 text-slate-500" />}
             </button>
             <button
+              type="button"
+              aria-label="Comment jouer"
               onClick={onOpenHowToPlay}
               className="p-2 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-300 transition"
             >
